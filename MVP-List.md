@@ -1,9 +1,9 @@
-Welcome to the EatingEasy wiki!
+# MVP List 
 
 EatingEasy is an OpenTable clone. EatingEasy  is an application that allows users to search restaurants, make reservations, write reviews, view other's reviews, and save favorites 
 
-1. Splash/Authentication (2 days)
-     * User can login, sign up, and sign out 
+## 1. Splash/Authentication (2 days)
+*  User can login, sign up, and sign out 
      * Upon sign up, users will need to input 
        first name, last name, email, and create a 
        username (unique), and password. 
