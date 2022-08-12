@@ -30,7 +30,7 @@ address, phone number, cuisine, details,
 additional features, hours, dress code, 
 website, and dining style
 
-### 4. Write Reviews (3 days)
+### 4. Write Reviews (3 days)(CRUD)
 * Users who are logged in will be able to 
 view their past reservations and leave a 
 review on their past reservations. 
