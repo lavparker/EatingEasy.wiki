@@ -1,1 +1,57 @@
 Welcome to the EatingEasy wiki!
+
+EatingEasy is an OpenTable clone. EatingEasy  is an application that allows users to search restaurants, make reservations, write reviews, view other's reviews, and save favorites 
+
+1. Splash/Authentication (2 days)
+     * User can login, sign up, and sign out 
+     * Upon sign up, users will need to input 
+       first name, last name, email, and create a 
+       username (unique), and password. 
+     *  If input for log in or sign up are 
+     invalid, the appropriate message will be 
+     displayed on the page 
+     * The splash page will include a photos and 
+      below an index of restaurants that the user 
+      will be able to click on 
+     *  Logged in users will be able to create 
+       reservations, save favorite restaurants, 
+       view current reservations, and leave 
+       ratings and reviews. 
+     
+2. Hosting on Heroku (0.5 days)
+
+3. Search Restaurants/Make Reservations (3 days)
+     *  User will be able to scroll through an 
+       index and see the ratings. 
+     *  User will be able to click on a 
+       restaurant and see the restaurant show 
+       page which will show the restaurant name, 
+       address, phone number, cuisine, details, 
+       additional features, hours, dress code, 
+       website, and dining style
+
+4. Write Reviews (3 days)
+    * Users who are logged in will be able to 
+      view their past reservations and leave a 
+      review on their past reservations. 
+    * User will be able to update, and delete 
+      their reviews 
+
+5. Leave Ratings (3 days)
+     *  Users who are logged in will be able to 
+        view their past reservations and leave a 
+        1-5 star rating 
+
+6. Save Favorites (2 days)
+     *  Users who are logged in will be able to 
+        save favorites, and remove favorites that 
+        have been previously saved 
+     *  Users who are logged in can click on a 
+       link on their profile to see the favorites 
+       that they currently have saved 
+     *  User will be able to click the saved 
+        restaurant, go to the restaurant's show 
+        page and create a new reservation 
+
+7. Production README (0.5 days)
+
