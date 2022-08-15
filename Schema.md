@@ -40,7 +40,7 @@ Postgres Database Schema
 * index on `address`, `unique: true`
 * index on `phone_number`, `unique: true`
 * index on `cuisine`
-* has_many `reservations`, `reviews`
+* has_many `reservations`, `reviews`, `favorites`
 
 ## `reservations`
 
