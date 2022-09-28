@@ -10,7 +10,7 @@ EatingEasy is an OpenTable clone. EatingEasy  is an application that allows user
 *  If input for log in or sign up are 
    invalid, the appropriate message will be 
    displayed on the page 
-* The splash page will include a photos and 
+* The splash page will include a photo and 
   below an index of restaurants that the user 
   will be able to click on 
 *  Logged in users will be able to create 
