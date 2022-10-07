@@ -20,9 +20,9 @@ EatingEasy is an OpenTable clone. EatingEasy  is an application that allows user
      
 ### 2. Hosting on Heroku (0.5 days)
 
-### 3. Search Restaurants/Make Reservations (3 days)
+### 3. Restaurants (3 days)
 *  User will be able to scroll through an 
-index and see the ratings. 
+index and see restaurant ratings. 
 *  User will be able to click on a 
 restaurant and see the restaurant show 
 page which will show the restaurant name, 
@@ -30,19 +30,27 @@ address, phone number, cuisine, details,
 additional features, hours, dress code, 
 website, and dining style
 
-### 4. Write Reviews (3 days)(CRUD)
+### 4. Reservations (3 days) (CRUD)
+* Users who are logged in will be able to 
+create a new reservation, or update/delete 
+an existing reservation. 
+
+### 5. Search (days)
+* Users will be able to search for existing
+ restaurants to view restaurant info and/or 
+ make reservations. 
+
+### 6. Ratings/ Reviews (3 days)(CRUD)
+* Users who are logged in will be able to 
+ view their past reservations and leave a 
+ 1-5 star rating. 
 * Users who are logged in will be able to 
 view their past reservations and leave a 
 review on their past reservations. 
 *  User will be able to update, and delete 
 their reviews 
 
-### 5. Leave Ratings (3 days)
-*  Users who are logged in will be able to 
-view their past reservations and leave a 
-1-5 star rating 
-
-### 6. Save Favorites (2 days)
+### 7. Save Favorites (2 days)
 *  Users who are logged in will be able to 
 save favorites, and remove favorites that 
 have been previously saved 
@@ -53,5 +61,5 @@ that they currently have saved
 restaurant, go to the restaurant's show 
 page and create a new reservation 
 
-### 7. Production README (0.5 days)
+### 8. Production README (0.5 days)
 
