@@ -28,12 +28,10 @@
 + `DELETE /api/reservations/:id` - cancels a reservation (destroy)
 
 ### `reviews`
-+ `GET /api/reviews/` - displays all reviews 
 + `POST /api/reviews` - creates a review (create)
 + `PATCH /api/reviews/:id` - edits a review (update)
 + `DELETE /api/reviews/:id` - deletes a review (destroy)
 
 ### `favorites`
-+ `GET /api/favorites` - shows favorite restaurants (show)
 + `POST /api/favorites` - saves a restaurant to favorites (create)
 + `DELETE /api/favorites/:id` - removes a restaurant from favorites (destroy) 
