@@ -23,4 +23,12 @@ The routes defined in `App` below, will render components between the `NavBar` a
  + `pastReservations`
   + `writeAReview`
   + `rateARestaurant`
-
++ `/`
+  + `Splash`
++ `/logout`
++ `/search`
+  + `searchBar`
++ `/restaurant/:restaurantId`
+  + `restaurantItem`
+  + `restaurantReviews`
+  + `restaurantReservations`
