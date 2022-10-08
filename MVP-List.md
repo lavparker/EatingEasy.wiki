@@ -4,13 +4,13 @@ EatingEasy is an OpenTable clone. EatingEasy  is an application that allows user
 
 ### 1. Splash/Authentication (2 days)
 * User can login, sign up, and sign out 
-* Upon sign up, users will need to input 
+* Upon clicking sign up, users will need to input 
   first name, last name, email, and create a 
   username (unique), and password 
-*  If input for log in or sign up are 
-   invalid, the appropriate message will be 
+*  If the input for log in or sign up are 
+   invalid, the appropriate message(s) will be 
    displayed on the page 
-* The splash page will include a photo and 
+* The splash page will include a nav bar, a photo and 
   below an index of restaurants that the user 
   will be able to click on 
 *  Logged in users will be able to create 
