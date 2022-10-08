@@ -25,7 +25,7 @@ EatingEasy is an OpenTable clone. EatingEasy  is an application that allows user
 index and see restaurant ratings
 *  User will be able to click on a 
 restaurant and see the restaurant show 
-page which will show the restaurant name, 
+page which will display the restaurant name, 
 address, phone number, cuisine, details, 
 additional features, hours, dress code, 
 website, and dining style
