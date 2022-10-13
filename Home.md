@@ -2,7 +2,7 @@ Welcome to the EatingEasy wiki!
 
 #EatingEasy Proposal 
 
-[EatingEasy Heroku] () (this link doesn't work yet :p) 
+[EatingEasy Heroku] https://eatingeasy.herokuapp.com/#/
 
 + [MVP List](mvp-list)
 + [Schema](schema)
